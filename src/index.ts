@@ -21,6 +21,20 @@ export default {
 			);
 
 			if (request.method === "GET" && response.status === 200) {
+				response.headers.set(
+					"Access-Control-Allow-Origin",
+					"https://fruitservers.net",
+				);
+				response.headers.set(
+					"Access-Control-Allow-Methods",
+					"GET, OPTIONS",
+				);
+				response.headers.set(
+					"Access-Control-Allow-Headers",
+					"Content-Type",
+				);
+				response.headers.set("Access-Control-Max-Age", "86400");
+
 				response.headers.delete("Set-Cookie");
 				response.headers.set(
 					"Cache-Control",
