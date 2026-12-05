@@ -1,4 +1,4 @@
-const upstream = "http://103.212.224.98:4000";
+const upstream = "http://103.212.224.98.sslip.io:4000";
 
 export default {
 	async fetch(request: Request): Promise<Response> {
